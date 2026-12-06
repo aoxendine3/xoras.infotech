@@ -9,3 +9,8 @@ dist/
 .env.local
 *.pem
 *.key
+.env.*
+!.env.example
+client_secret*.json
+*client_secret*.json
+*credentials*.json
